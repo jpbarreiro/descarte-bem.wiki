@@ -1,12 +1,22 @@
 Welcome to the app-Descarte-Bem wiki!
 
-Destinação dos medicamentos
+**NOME DO PROJETO**: Descarte
 
-Descarte
+**PROPÓSITO**: Destinação dos medicamentos
 
+**OBJETIVO**: Promover o descarte seguro de medicamento
 
+**JUSTIFICATIVA**: 
+1. O descarte incorreto de medicamentos ameaça ecossistemas aquáticos e solo;
+2. O desconhecimento da população sobre os impactos negativos do descarte incorreto para  saúde 
+3. A necessidade de educar e fornecer alternativas práticas para o descarte adequado, visando ações 
+proativas em prol da saúde pública e do meio ambiente.
 
-Promover o descarte seguro de medicamento.
+**BENEFÍCIOS**:
+1. Redução de resíduos  químicos no meio ambiente
+2. Redução dos riscos de intoxicação e efeitos negativos à saúde causados pela ingestão de medicamentos vencidos
+3. Promoção do senso de responsabilidade ambiental da cultura de cuidado ao meio ambiente
+4. Estímulo à participação ativa na preservação do ecossistema, resultando em um impacto positivo duradouro.
 
   Prefeitura de Niterói 
  Farmácias privadas 
@@ -23,9 +33,7 @@ Promover o descarte seguro de medicamento.
 3.Conteúdo educativo disponibilizado no aplicativo, como por exemplo: Logística Reversa; 
 4.Gamificação para engajamento e conscientização: Uma estratégia futura visando criar uma experiência envolvente e motivadora para os usuários, através de desafios, recompensas e progressão de níveis, estimulando práticas contínuas de descarte responsável.
 
-1) O descarte incorreto de medicamentos ameaça ecossistemas aquáticos e solo;
-2) O desconhecimento da população sobre os impactos negativos do descarte incorreto para  saúde 
-3) A necessidade de educar e fornecer alternativas práticas para o descarte adequado, visando ações proativas em prol da saúde pública e do meio ambiente.
+
 
  Login, por meio do google ou criação de cadastro
  Geoprocessamento dos locais para descarte
@@ -57,10 +65,7 @@ Estabelecimento de parcerias para descarte
 ?
 ?
 
- Redução de resíduos  químicos no meio ambiente
- Redução dos riscos de intoxicação e efeitos negativos à saúde causados pela ingestão de medicamentos vencidos
- Promoção do senso de responsabilidade ambiental da cultura de cuidado ao meio ambiente
- Estímulo à participação ativa na preservação do ecossistema, resultando em um impacto positivo duradouro.
+
 
  Não aumentar a segurança do sistema
 .
