@@ -18,28 +18,46 @@ proativas em prol da saúde pública e do meio ambiente.
 3. Promoção do senso de responsabilidade ambiental da cultura de cuidado ao meio ambiente
 4. Estímulo à participação ativa na preservação do ecossistema, resultando em um impacto positivo duradouro.
 
-  Prefeitura de Niterói 
- Farmácias privadas 
- Munícipes
+**CARACTERÍSTICAS**:
+1. Aplicativo projetado com interface intuitiva e linguagem acessível, abrangendo uma ampla gama de usuários, promovendo a participação e engajamento de diversos públicos na causa do descarte seguro de medicamentos;
+2. Geolocalização para identificar locais de descarte adequado próximos ao usuário;
+3. Conteúdo educativo disponibilizado no aplicativo, como por exemplo: Logística Reversa; 
+4. Gamificação para engajamento e conscientização: Uma estratégia futura visando criar uma experiência envolvente e motivadora para os usuários, através de desafios, recompensas e progressão de níveis, estimulando práticas contínuas de descarte responsável.
 
- Adoção do sistema ser problemática.
+**ESCOPO**:
+1. Login, por meio do google ou criação de cadastro
+2. Geoprocessamento dos locais para descarte
+3. Meios de informação sobre armazenamento e descarte de medicamentos
+4. Postagem das experiências de descarte em redes sociais
+5. Pontuação; estratégias de gamificação.
 
- A população não tem informação sobre descarte correto de medicamentos 
- Orientar a população redundará em melhores práticas
- Existem pontos para descarte de medicamentos em logística reversa em farmácias privadas.
+**NÃO ESCOPO**:
+1. Não aumentar a segurança do sistema
+ 
+**STAKEHOLDERS**:
+1. Prefeitura de Niterói 
+2. Farmácias privadas 
+3. Munícipes
 
-1.Aplicativo projetado com interface intuitiva e linguagem acessível, abrangendo uma ampla gama de usuários, promovendo a participação e engajamento de diversos públicos na causa do descarte seguro de medicamentos;
-2.Geolocalização para identificar locais de descarte adequado próximos ao usuário;
-3.Conteúdo educativo disponibilizado no aplicativo, como por exemplo: Logística Reversa; 
-4.Gamificação para engajamento e conscientização: Uma estratégia futura visando criar uma experiência envolvente e motivadora para os usuários, através de desafios, recompensas e progressão de níveis, estimulando práticas contínuas de descarte responsável.
+**PREMISSAS E RESTRIÇÕES**:
+1. A população não tem informação sobre descarte correto de medicamentos 
+2. Orientar a população redundará em melhores práticas
+3. Existem pontos para descarte de medicamentos em logística reversa em farmácias privadas.
+
+**RISCOS**:
+1. Adoção do sistema ser problemática.
+
+**ENTREGAS**:
+
+**DATAS**:
+
+**INVESTIMENTOS**:
+ 
 
 
 
- Login, por meio do google ou criação de cadastro
- Geoprocessamento dos locais para descarte
- Meios de informação sobre armazenamento e descarte de medicamentos
- Postagem das experiências de descarte em redes sociais
- Pontuação; estratégias de gamificação.
+
+
 
 Aplicativo;
 Página Web;
@@ -47,25 +65,3 @@ Material educativo;
 Manual do aplicativo;
 Estabelecimento de parcerias para descarte
 
-?
-?
-?
-?
-?
-?
-?
-?
-
-?
-?
-?
-?
-?
-?
-?
-?
-
-
-
- Não aumentar a segurança do sistema
-.
