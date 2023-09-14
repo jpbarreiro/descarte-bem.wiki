@@ -42,12 +42,17 @@ proativas em prol da saúde pública e do meio ambiente.
 **PREMISSAS E RESTRIÇÕES**:
 1. A população não tem informação sobre descarte correto de medicamentos 
 2. Orientar a população redundará em melhores práticas
-3. Existem pontos para descarte de medicamentos em logística reversa em farmácias privadas.
+3. Existem pontos para descarte de medicamentos em logística reversa em farmácias privadas
 
 **RISCOS**:
-1. Adoção do sistema ser problemática.
+1. Adoção do sistema ser problemática
 
 **ENTREGAS**:
+1. Aplicativo;
+2. Página Web;
+3. Material educativo;
+4. Manual do aplicativo;
+5. Estabelecimento de parcerias para descarte
 
 **DATAS**:
 
@@ -59,9 +64,5 @@ proativas em prol da saúde pública e do meio ambiente.
 
 
 
-Aplicativo;
-Página Web;
-Material educativo;
-Manual do aplicativo;
-Estabelecimento de parcerias para descarte
+
 
